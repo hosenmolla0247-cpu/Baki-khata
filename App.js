@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react'; 
 
 export default function App() {
   const [businessName, setBusinessName] = useState(() => localStorage.getItem('bk_biz_name') || '');
